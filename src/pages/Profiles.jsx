@@ -25,7 +25,7 @@ const people = [
   },
   {
     name: "Lorenzo",
-    bio: "Crazy, tough, loves his siblings",
+    bio: "Crazy, tough, loves his siblings.",
     avatarUrl: "https://i.pravatar.cc/400?img=4",
   },
   {
