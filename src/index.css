@@ -1,0 +1,25 @@
+/* Global tweaks that respect Bootstrap theme variables */
+:root {
+  /* you can add brand vars here if needed */
+}
+
+body {
+  color: var(--bs-body-color);
+  background: var(--bs-body-bg);
+}
+
+a.active {
+  text-decoration: underline;
+}
+
+/* Card tweaks remain theme-aware because they use Bootstrap tokens */
+.card {
+  border-color: var(--bs-border-color);
+  border-radius: 12px;
+}
+
+/* Optional spacing helpers */
+.container {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}

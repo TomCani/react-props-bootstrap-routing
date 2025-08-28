@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Props + Bootstrap + Routing</title>
+    <script>
+      // Set Bootstrap color mode ASAP based on your site's saved preference
+      (function () {
+        try {
+          const keys = ["theme", "color-mode", "mode", "bs-theme"];
+          let saved;
+          for (const k of keys) {
+            const v = localStorage.getItem(k);
+            if (v) { saved = v; break; }
+          }
+          const theme =
+            saved === "dark" || saved === "light"
+              ? saved
+              : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light");
+          document.documentElement.setAttribute("data-bs-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-bs-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
